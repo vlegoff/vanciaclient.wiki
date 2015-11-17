@@ -5,7 +5,7 @@ Vancia client is a [MUD](https://en.wikipedia.org/wiki/MUD) client.  Its main fo
 ## Project documentation
 
 | Document                          | Status | Progress |
-| --------------------------------- | ------ | --------:|
+| --------------------------------- | ------ | -------- |
 | [[Constitution|constitution]]     | New    |       0% |
 | [[Specifications|specifications]] | New    |       0% |
-| [[Coding guidelin|coding]]        | Open   |       0% |
+| [[Coding guideline|coding]]       | Open   |       0% |
