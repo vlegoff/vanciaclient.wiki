@@ -1,0 +1,3 @@
+# Coding guidelines
+
+Every developer of this project, either directly or indirectly (using pull requests to propose changes, for instance), should write code that matches these conventions and guidelines.  The following guidelines are mostly inherited from the [PEP 20](https://www.python.org/dev/peps/pep-0020/) and [PEP 8](https://www.python.org/dev/peps/pep-0008/)b which respectively describe general guidelines for readability and detailed conventions.
